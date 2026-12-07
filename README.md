@@ -7,7 +7,7 @@
 ---
 
  🍷 Sobre mim
-- 🔭 Tenho 17 anos, Estudo no Senai faz exatos 3 meses, e escolhi a área de TI por querer desenvolver melhor minhas habilidades sobre tecnologia.
+- 🔭 Tenho 17 anos, Estudo no Senai faz exatos 3 meses, e escolhi área de TI por querer desenvolver melhor minhas habilidades sobre tecnologia.
 - 🎓 Estudando TI / Senai Florianópolis
 - 🌱 Aprendendo Informática para Internet
 
