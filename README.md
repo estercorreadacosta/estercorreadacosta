@@ -19,24 +19,23 @@
 ![Git](https://img.shields.io/badge/Git-800020?style=for-the-badge&logo=git&logoColor=white)
 
 ### 📊 Estatísticas
-### 📊 Estatísticas
 
 <p align="center">
   <!-- Resumo: estrelas, commits, PRs, issues -->
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&title_color=E8A0B4&text_color=F5E6E8&icon_color=C0334D&bg_color=1A0A0F&border_color=800020" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Estercorreadacosta&show_icons=true&title_color=E8A0B4&text_color=F5E6E8&icon_color=C0334D&bg_color=1A0A0F&border_color=800020" height="160" />
 
   <!-- Linguagens mais usadas -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&title_color=E8A0B4&text_color=F5E6E8&bg_color=1A0A0F&border_color=800020" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Estercorreadacosta&layout=compact&title_color=E8A0B4&text_color=F5E6E8&bg_color=1A0A0F&border_color=800020" height="160" />
 </p>
 
 <p align="center">
   <!-- Sequência de dias contribuindo -->
-  <img src="https://streak-stats.demolab.com?user=SEU-USUARIO&background=1A0A0F&border=800020&ring=C0334D&fire=D4AF37&currStreakNum=F5E6E8&sideNums=F5E6E8&currStreakLabel=E8A0B4&sideLabels=E8A0B4&dates=F5E6E8" height="160" />
+  <img src="https://streak-stats.demolab.com?user=Estercorreadacosta&background=1A0A0F&border=800020&ring=C0334D&fire=D4AF37&currStreakNum=F5E6E8&sideNums=F5E6E8&currStreakLabel=E8A0B4&sideLabels=E8A0B4&dates=F5E6E8" height="160" />
 </p>
 
 <p align="center">
   <!-- Gráfico de atividade -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU-USUARIO&bg_color=1A0A0F&color=E8A0B4&line=C0334D&point=D4AF37&area=true&area_color=800020&hide_border=true" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Estercorreadacosta&bg_color=1A0A0F&color=E8A0B4&line=C0334D&point=D4AF37&area=true&area_color=800020&hide_border=true" width="95%" />
 </p>
 
 ### 📫 Contato
