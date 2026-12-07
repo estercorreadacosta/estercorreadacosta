@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=800020&height=200&section=header&text=Ester%20Correa&fontSize=50&fontColor=F5E6E8&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=E8A0B4&center=true&vCenter=true&width=435&lines=Estudante+de+programa%C3%A7%C3%A3o;Apaixonado+por+tecnologia;Sempre+aprendendo+algo+novo" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=E8A0B4&center=true&vCenter=true&width=435&lines=Estudante+de+programa%C3%A7%C3%A3o;Apaixonada+por+tecnologia;Sempre+aprendendo+algo+novo" alt="Texto animado" />
 </p>
 
 ---
