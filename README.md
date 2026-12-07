@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=800020&height=200&section=header&text=Seu%20Nome&fontSize=50&fontColor=F5E6E8&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=800020&height=200&section=header&text=Ester%20Correa&fontSize=50&fontColor=F5E6E8&animation=fadeIn" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E8A0B4&center=true&vCenter=true&width=435&lines=Estudante+de+programação;Apaixonado(a)+por+tecnologia;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
@@ -6,7 +6,7 @@
 
 ---
 
-### 🍷 Sobre mim
+ 🍷 Sobre mim
 - 🔭 Tenho 17 anos, Estudo no Senai faz exatos 3 meses, e escolhi a área de TI por querer desenvolver melhor minhas habilidades sobre tecnologia.
 - 🎓 Estudando TI / Senai Florianópolis
 - 🌱 Aprendendo Informática para Internet
@@ -25,9 +25,9 @@
 </p>
 
 ### 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C0334D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ester-correa-41a72a363/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C0334D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ester-correa-41a72a363/?skipRedirect=true&contentTrackingId=7NLv92eUQkuLj%2F9%2BStlA6Q%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product)
 
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=800020&height=100&section=footer" width="100%" /> -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=800020&height=100&section=footer" width="100%" />
 
 
 <!--
