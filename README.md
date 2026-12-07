@@ -7,11 +7,9 @@
 ---
 
 ### 🍷 Sobre mim
-- 🎓 Estudando [curso/área]
-- 🔭 Atualmente trabalhando em [projeto]
-- 🌱 Aprendendo [tecnologias]
-- 💬 Pergunte-me sobre [assunto]
-- ✨ Curiosidade: [algo divertido sobre você]
+- 🔭 Tenho 17 anos, Estudo no Senai faz exatos 3 meses, e escolhi a área de TI por querer desenvolver melhor minhas habilidades sobre tecnologia.
+- 🎓 Estudando TI / Senai Florianópolis
+- 🌱 Aprendendo Informática para Internet
 
 ### 🛠️ Tecnologias
 ![HTML5](https://img.shields.io/badge/HTML5-800020?style=for-the-badge&logo=html5&logoColor=white)
@@ -27,8 +25,7 @@
 </p>
 
 ### 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C0334D?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-PERFIL)
-[![Email](https://img.shields.io/badge/Email-C0334D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C0334D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ester-correa-41a72a363/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=800020&height=100&section=footer" width="100%" />
 
