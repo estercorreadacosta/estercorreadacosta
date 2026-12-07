@@ -27,7 +27,7 @@
 ### 📫 Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-C0334D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ester-correa-41a72a363/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=800020&height=100&section=footer" width="100%" />
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=800020&height=100&section=footer" width="100%" /> -->
 
 
 <!--
